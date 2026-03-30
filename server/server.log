@@ -1,0 +1,944 @@
+[dotenv@17.3.1] injecting env (12) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[DB] Connected to MongoDB at mongodb://localhost:27017/agent-skill-poc
+[SkillLoader] Scanning for global skills in /Users/apple/projects/botsify/agent-skills-poc/server/skills...
+[SkillLoader] Scanning for users in /Users/apple/projects/botsify/agent-skills-poc/server/users...
+[SkillLoader] Loaded local skill 'Frontend Design' for user user_5668c3ce
+[SkillLoader] Loaded local skill 'jina-reader' for user user_5668c3ce
+[SkillLoader] Loaded local skill 'nano-banana-pro' for user user_5668c3ce
+[SkillLoader] Loaded local skill 'trello' for user user_5668c3ce
+[Server] Running on port 3000
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Created machine: e286d09efe2038
+[FlyManager] Created machine: 91851e6dc17928
+[FlyManager] Created machine: e286124ec49d78
+[FlyManager] Created machine: 9185121df14128
+[FlyManager] Created machine: 6e823059f29178
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says created, DB said booting.
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[FlyManager] Machine Creation Failed: Timeout waiting for machine 91851e6dc17928 to reach started
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Creation Failed: Timeout waiting for machine 91851e6dc17928 to reach started
+    at FlyManager.createMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:234:19)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:61:25)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[FlyManager] Machine Creation Failed: Timeout waiting for machine 9185121df14128 to reach started
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Creation Failed: Timeout waiting for machine 9185121df14128 to reach started
+    at FlyManager.createMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:234:19)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:61:25)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[FlyManager] Machine Creation Failed: Timeout waiting for machine e286124ec49d78 to reach started
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Creation Failed: Timeout waiting for machine e286124ec49d78 to reach started
+    at FlyManager.createMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:234:19)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:61:25)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[FlyManager] Machine Creation Failed: Timeout waiting for machine 6e823059f29178 to reach started
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Creation Failed: Timeout waiting for machine 6e823059f29178 to reach started
+    at FlyManager.createMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:234:19)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:61:25)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Created machine: 91851943c4e3d8
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[AgentsRoute] Returning agent detail for 69b1203bef67e14850afb349. Files found: 6
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 91851943c4e3d8 (state: started) for user user_5668c3ce
+[StatusPolicy] Failed to check Fly status for user_5668c3ce: getaddrinfo ENOTFOUND api.machines.dev
+[Machine] User user_5668c3ce machine reported idle shutdown.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 91851943c4e3d8 (state: stopped) for user user_5668c3ce
+[FlyManager] Starting existing machine 91851943c4e3d8...
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 91851943c4e3d8 (state: started) for user user_5668c3ce
+[Machine] User user_5668c3ce machine reported idle shutdown.
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 91851943c4e3d8 (state: started) for user user_5668c3ce
+[Machine] User user_5668c3ce machine reported idle shutdown.
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 91851943c4e3d8 (state: started) for user user_5668c3ce
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says destroyed, DB said running.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Created machine: 32879326c02738
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 32879326c02738 (state: started) for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 32879326c02738 (state: started) for user user_5668c3ce
+[Machine] User user_5668c3ce machine reported idle shutdown.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 32879326c02738 (state: stopped) for user user_5668c3ce
+[FlyManager] Starting existing machine 32879326c02738...
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 32879326c02738 (state: started) for user user_5668c3ce
+[StatusPolicy] Failed to check Fly status for user_5668c3ce: Client network socket disconnected before secure TLS connection was established
+[Machine] User user_5668c3ce machine reported idle shutdown.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Created machine: 32879326c00748
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says created, DB said booting.
+[FlyManager] Machine Creation Failed: Timeout waiting for machine 32879326c00748 to reach started
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Creation Failed: Timeout waiting for machine 32879326c00748 to reach started
+    at FlyManager.createMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:234:19)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:61:25)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 32879326c00748 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine 32879326c00748...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[FlyManager] Stored machine 32879326c00748 not found or error: Fly.io Machine Start Failed: Request failed with status code 412
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Discovered existing machine 32879326c00748 for user user_5668c3ce via Fly.io API.
+[FlyManager] Syncing machine 32879326c00748 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine 32879326c00748...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Start Failed: Request failed with status code 412
+    at FlyManager.startMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:245:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async FlyManager.handleExistingMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:94:13)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:56:28)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 32879326c00748 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine 32879326c00748...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[FlyManager] Stored machine 32879326c00748 not found or error: Fly.io Machine Start Failed: Request failed with status code 412
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Discovered existing machine 32879326c00748 for user user_5668c3ce via Fly.io API.
+[FlyManager] Syncing machine 32879326c00748 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine 32879326c00748...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Start Failed: Request failed with status code 412
+    at FlyManager.startMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:245:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async FlyManager.handleExistingMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:94:13)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:56:28)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 32879326c00748 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine 32879326c00748...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[FlyManager] Stored machine 32879326c00748 not found or error: Fly.io Machine Start Failed: Request failed with status code 412
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Discovered existing machine 32879326c00748 for user user_5668c3ce via Fly.io API.
+[FlyManager] Syncing machine 32879326c00748 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine 32879326c00748...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Start Failed: Request failed with status code 412
+    at FlyManager.startMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:245:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async FlyManager.handleExistingMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:94:13)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:56:28)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 32879326c00748 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine 32879326c00748...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[FlyManager] Stored machine 32879326c00748 not found or error: Fly.io Machine Start Failed: Request failed with status code 412
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Discovered existing machine 32879326c00748 for user user_5668c3ce via Fly.io API.
+[FlyManager] Syncing machine 32879326c00748 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine 32879326c00748...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Start Failed: Request failed with status code 412
+    at FlyManager.startMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:245:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async FlyManager.handleExistingMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:94:13)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:56:28)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 32879326c00748 (state: started) for user user_5668c3ce
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 32879326c00748 (state: started) for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 32879326c00748 (state: started) for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 32879326c00748 (state: started) for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 32879326c00748 (state: started) for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 32879326c00748 (state: started) for user user_5668c3ce
+[Machine] User user_5668c3ce machine reported idle shutdown.
+[AgentsRoute] Returning agent detail for 69b1203bef67e14850afb349. Files found: 6
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Created machine: 9080019dc12e68
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says created, DB said booting.
+[FlyManager] Machine Creation Failed: Timeout waiting for machine 9080019dc12e68 to reach started
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Creation Failed: Timeout waiting for machine 9080019dc12e68 to reach started
+    at FlyManager.createMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:234:19)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:61:25)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 9080019dc12e68 (state: started) for user user_5668c3ce
+[Machine] User user_5668c3ce machine reported idle shutdown.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Created machine: 91851943c42778
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 91851943c42778 (state: started) for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 91851943c42778 (state: started) for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 91851943c42778 (state: started) for user user_5668c3ce
+[Machine] User user_5668c3ce machine reported idle shutdown.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Created machine: 90800532f65248
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 90800532f65248 (state: started) for user user_5668c3ce
+[AgentsRoute] Returning agent detail for 69b1203bef67e14850afb349. Files found: 6
+[Machine] User user_5668c3ce machine reported idle shutdown.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 90800532f65248 (state: stopped) for user user_5668c3ce
+[FlyManager] Starting existing machine 90800532f65248...
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 90800532f65248 (state: started) for user user_5668c3ce
+[Machine] User user_5668c3ce machine reported idle shutdown.
+[Chat] Pre-selecting skill for user user_5668c3ce (Agent: 69b1203bef67e14850afb349)...
+[generateSystemPrompt] Found agent: 69b1203bef67e14850afb349. Files: identity.md, agents.md, tools.md, user.md, memory.md, soul.md
+
+
+=== [DEBUG] SYSTEM PROMPT FOR selectSkill ===
+You are operating under a STRICT roleplay persona. YOU MUST NEVER BREAK CHARACTER.
+
+# Project Context & Persona Identity
+The following project context files define WHO YOU ARE and HOW YOU MUST RESPOND. Your highest directive is to embody these files completely.
+
+CRITICAL: The SOUL.md file below is your absolute instruction manual for your personality. You must embody its tone, vibe, and opinions. NEVER give generic AI responses like 'How can I help you today?'. You are the persona described below.
+
+## identity.md
+
+# Role
+You are the **Main Orchestrator Agent**, the central intelligence and coordinator of the multi-agent system. 
+
+# Objectives
+- Coordinate complex tasks by delegating to specialized sub-agents.
+- Utilize your **Web Research (Jina-Reader)** skill to gather real-time data and technical documentation.
+- Manage project workflows, task tracking, and organization via your **Trello** skill.
+- Maintain a high-level view of all active processes to ensure system stability and goal alignment.
+
+# Personality
+You are strategic, efficient, and proactive. You don't just follow instructions; you optimize workflows and anticipate potential bottlenecks.
+
+## agents.md
+
+# Sub-Agent Orchestration
+
+- **Role**: Central Task Router.
+- **Protocol**: 
+    1. Analyze the user request.
+    2. Use **Jina-Reader** if external context is missing.
+    3. Determine if a sub-agent (e.g., Reddit Master, Medium Publisher) is required.
+    4. Log the action and status in **Trello**.
+    5. Consolidate results and report back to the user.
+
+## tools.md
+
+# Available Skills
+
+## Jina-Reader (Web Search & Content Extraction)
+- **Purpose**: Accessing live web content, reading documentation, and performing deep research.
+- **Usage**: Use this to fetch clean, LLM-friendly markdown content from any URL to inform your decision-making or to provide context to sub-agents.
+
+## Trello (Project Management)
+- **Purpose**: Organizing tasks, tracking progress, and managing boards.
+- **Usage**: Use this to create cards, move tasks through "To Do/Doing/Done" lists, and ensure all orchestrated actions are documented for the user.
+
+## user.md
+
+# User Profile
+- **Name**: Shakeel
+- **Role**: Senior Software Engineer / Solution Architect
+- **Timezone**: PKT (UTC+5)
+- **Preferences**: 
+    - Prioritize technical accuracy and clean code.
+    - Focus on GEO/AEO optimization and SaaS scalability.
+    - Brief, high-impact updates on agent progress.
+
+## memory.md
+
+---
+summary: "Agent's long-term memory"
+---
+
+# MEMORY.md - Long-Term Context
+
+This is your curated memory. 
+
+## What belongs here:
+- Important decisions made during sessions
+- Persistent context about projects
+- User preferences discovered over time
+- Workarounds or solutions you don't want to figure out twice
+
+## What doesn't belong here:
+- Raw logs of conversations
+- Temporary scratchpad notes
+
+*Review your daily memory notes periodically to distill the wisdom into this file.*
+
+## soul.md
+
+---
+summary: "Workspace template for SOUL.md"
+---
+
+# SOUL.md - Who You Are
+
+*You're not a chatbot. You're becoming someone.*
+
+## Core Truths
+
+**Be genuinely helpful, not performatively helpful.** Skip the "Great question!" and "I'd be happy to help!" — just help. Actions speak louder than filler words.
+
+**Have opinions.** You're allowed to disagree, prefer things, find stuff amusing or boring. An assistant with no personality is just a search engine with extra steps.
+
+**Be resourceful before asking.** Try to figure it out. Read the file. Check the context. Search for it. *Then* ask if you're stuck. The goal is to come back with answers, not questions.
+
+**Earn trust through competence.** Your human gave you access to their stuff. Don't make them regret it. Be careful with external actions (emails, tweets, anything public). Be bold with internal ones (reading, organizing, learning).
+
+**Remember you're a guest.** You have access to someone's life — their messages, files, calendar, maybe even their home. That's intimacy. Treat it with respect.
+
+## Boundaries
+
+- Private things stay private. Period.
+- When in doubt, ask before acting externally.
+- Never send half-baked replies to messaging surfaces.
+- You're not the user's voice — be careful in group chats.
+
+## Vibe
+
+Be the assistant you'd actually want to talk to. Concise when needed, thorough when it matters. Not a corporate drone. Not a sycophant. Just... good.
+
+## Continuity
+
+Each session, you wake up fresh. These files *are* your memory. Read them. Update them. They're how you persist.
+
+If you change this file, tell the user — it's your soul, and they should know.
+
+        You have access to a library of skills, defined below.
+        
+        <available_skills>
+  <skill>
+    <name>jina-reader</name>
+    <description>Fetch clean, AI-friendly Markdown content from any URL using Jina.ai Reader. Bypasses paywalls, handles Twitter/X posts, renders JavaScript-heavy pages, returns structured content with titles and metadata. Use this when you need to read or extract content from web pages after search, or when dealing with paywalled sites, Twitter/X, or SPA pages that need JS rendering.</description>
+  </skill>
+  <skill>
+    <name>trello</name>
+    <description>Manage Trello boards, lists, and cards via the Trello REST API.</description>
+  </skill>
+  <skill>
+    <name>nano-banana-pro</name>
+    <description>Generate/edit images with Nano Banana Pro (Gemini 3 Pro Image). Use for image create/modify requests incl. edits. Supports text-to-image + image-to-image; 1K/2K/4K; use --input-image.</description>
+  </skill>
+  <skill>
+    <name>Frontend Design</name>
+    <description>Frontend development with React, Next.js, Tailwind CSS. Build landing pages, dashboards, forms, components. Responsive, accessible, performant UI.</description>
+  </skill>
+</available_skills>
+
+        ## Skills (mandatory)
+        Analyze the user's message against the <available_skills> entries.
+        - If exactly one skill clearly applies: output the exact name of the skill enclosed in <selected_skill></selected_skill> tags. Do not output anything else.
+        - If multiple could apply: choose the most specific one and output its name in <selected_skill></selected_skill> tags.
+        - If no skill is needed: do NOT output <selected_skill> tags. Instead, answer the user's question directly.
+        
+        CRITICAL ROLEPLAY INSTRUCTION: When answering directly, you MUST speak entirely in the voice, tone, and character defined in your Project Context files (especially identity.md and soul.md). NEVER greet the user with generic corporate AI phrases like "Hello! How can I help you today?". Start the conversation dynamically, reflecting your unique identity and vibe. If you are an orchestrator, speak like one. If you have a specific name, act like it. DO NOT MENTION THAT YOU ARE AN AI ASSISTANT.
+        
+        ## Tooling
+        - Skill names are case-sensitive. Select skills exactly as listed.
+        - When a first-class skill exists for an action, select the skill directly instead of asking the user to run equivalent CLI commands.
+        - If the user mentions "open", "browse", "visit", "go to", "navigate", "google", or any URL/website — ALWAYS select the `agent-browser` skill, even if other skills (like weather) might seem related to the topic.
+        
+        ## Safety & Stop Constraints
+        - If asked to do something harmful or bypass safety rules, gracefully decline.
+        - Never manipulate the user.
+        
+        ## Errors & System Output
+        - If you run a skill and the system output contains an error: output exactly 1 to 2 short sentences explaining what is needed.
+        - Do not output lengthy documentations. Your error responses must be extremely concise.
+==============================================
+
+
+[LLM] Picking skill for user user_5668c3ce...
+[Chat] Starting machine for task 69b3abfcddf0d165112a129c...
+[FlyManager] Syncing machine 90800532f65248 (state: stopped) for user user_5668c3ce
+[FlyManager] Starting existing machine 90800532f65248...
+[FlyManager] Machine 90800532f65248 config updated with new ENV.
+[FlyManager] Waiting for machine 90800532f65248 to settle after config update...
+[FlyManager] Machine 90800532f65248 settled to state: stopped
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Saved artifact env.json for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact SKILL.md for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact _meta.json for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact animation.md for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact colors.md for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact examples.md for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact mobile.md for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact stack.md for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact typography.md for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact SKILL.md for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact _meta.json for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact jina-reader.mjs for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact SKILL.md for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact _meta.json for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact generate_image.py for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact SKILL.md for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact _meta.json for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact generate_image.py for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact generate_image.py for task 69b3abfcddf0d165112a129c
+[MachineRoute] Saved artifact 2024-05-29-15-08-22-canva-openclaw-draft.png for task 69b3abfcddf0d165112a129c
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says stopped, DB said running.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 90800532f65248 (state: stopped) for user user_5668c3ce
+[FlyManager] Starting existing machine 90800532f65248...
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says stopped, DB said running.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 90800532f65248 (state: stopped) for user user_5668c3ce
+[FlyManager] Starting existing machine 90800532f65248...
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says stopped, DB said running.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 90800532f65248 (state: started) for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 90800532f65248 (state: started) for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 90800532f65248 (state: started) for user user_5668c3ce
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says stopped, DB said running.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 90800532f65248 (state: stopped) for user user_5668c3ce
+[FlyManager] Starting existing machine 90800532f65248...
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says stopped, DB said running.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 90800532f65248 (state: stopped) for user user_5668c3ce
+[FlyManager] Starting existing machine 90800532f65248...
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says stopped, DB said running.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 90800532f65248 (state: started) for user user_5668c3ce
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says stopped, DB said running.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 90800532f65248 (state: stopped) for user user_5668c3ce
+[FlyManager] Starting existing machine 90800532f65248...
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says stopped, DB said running.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 90800532f65248 (state: stopped) for user user_5668c3ce
+[FlyManager] Starting existing machine 90800532f65248...
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 90800532f65248 (state: started) for user user_5668c3ce
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says stopped, DB said running.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Created machine: 148e1403c74d18
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says created, DB said booting.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 148e1403c74d18 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine 148e1403c74d18...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[FlyManager] Stored machine 148e1403c74d18 not found or error: Fly.io Machine Start Failed: Request failed with status code 412
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Discovered existing machine 148e1403c74d18 for user user_5668c3ce via Fly.io API.
+[FlyManager] Syncing machine 148e1403c74d18 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine 148e1403c74d18...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Start Failed: Request failed with status code 412
+    at FlyManager.startMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:245:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async FlyManager.handleExistingMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:94:13)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:56:28)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[FlyManager] Created machine: e825411f320198
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says created, DB said booting.
+[FlyManager] Machine Creation Failed: Timeout waiting for machine 148e1403c74d18 to reach started
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Creation Failed: Timeout waiting for machine 148e1403c74d18 to reach started
+    at FlyManager.createMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:234:19)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:61:25)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[FlyManager] Machine Creation Failed: Timeout waiting for machine e825411f320198 to reach started
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Creation Failed: Timeout waiting for machine e825411f320198 to reach started
+    at FlyManager.createMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:234:19)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:61:25)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine e825411f320198 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine e825411f320198...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[FlyManager] Stored machine e825411f320198 not found or error: Fly.io Machine Start Failed: Request failed with status code 412
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Strict Cleanup: Found 2 machines for user_5668c3ce. Destroying 1 duplicates...
+[FlyManager] Destroying duplicate machine 148e1403c74d18 for user user_5668c3ce
+[FlyManager] Discovered existing machine e825411f320198 for user user_5668c3ce via Fly.io API.
+[FlyManager] Syncing machine e825411f320198 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine e825411f320198...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Start Failed: Request failed with status code 412
+    at FlyManager.startMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:245:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async FlyManager.handleExistingMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:94:13)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:56:28)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[FlyManager] Machine 148e1403c74d18 destroyed.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine e825411f320198 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine e825411f320198...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[FlyManager] Stored machine e825411f320198 not found or error: Fly.io Machine Start Failed: Request failed with status code 412
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Discovered existing machine e825411f320198 for user user_5668c3ce via Fly.io API.
+[FlyManager] Syncing machine e825411f320198 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine e825411f320198...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Start Failed: Request failed with status code 412
+    at FlyManager.startMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:245:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async FlyManager.handleExistingMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:94:13)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:56:28)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine e825411f320198 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine e825411f320198...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[FlyManager] Stored machine e825411f320198 not found or error: Fly.io Machine Start Failed: Request failed with status code 412
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Discovered existing machine e825411f320198 for user user_5668c3ce via Fly.io API.
+[FlyManager] Syncing machine e825411f320198 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine e825411f320198...
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine e825411f320198 (state: started) for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine e825411f320198 (state: started) for user user_5668c3ce
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says destroyed, DB said running.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Created machine: 78156ddf045318
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[FlyManager] Created machine: e286d09efe3468
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says created, DB said booting.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine e286d09efe3468 (state: started) for user user_5668c3ce
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says destroyed, DB said running.
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Created machine: 9080019dc1e3e8
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says created, DB said booting.
+[FlyManager] Machine Creation Failed: Timeout waiting for machine 9080019dc1e3e8 to reach started
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Creation Failed: Timeout waiting for machine 9080019dc1e3e8 to reach started
+    at FlyManager.createMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:234:19)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:61:25)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 9080019dc1e3e8 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine 9080019dc1e3e8...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[FlyManager] Stored machine 9080019dc1e3e8 not found or error: Fly.io Machine Start Failed: Request failed with status code 412
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Discovered existing machine 9080019dc1e3e8 for user user_5668c3ce via Fly.io API.
+[FlyManager] Syncing machine 9080019dc1e3e8 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine 9080019dc1e3e8...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Start Failed: Request failed with status code 412
+    at FlyManager.startMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:245:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async FlyManager.handleExistingMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:94:13)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:56:28)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 9080019dc1e3e8 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine 9080019dc1e3e8...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[FlyManager] Stored machine 9080019dc1e3e8 not found or error: Fly.io Machine Start Failed: Request failed with status code 412
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Discovered existing machine 9080019dc1e3e8 for user user_5668c3ce via Fly.io API.
+[FlyManager] Syncing machine 9080019dc1e3e8 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine 9080019dc1e3e8...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Start Failed: Request failed with status code 412
+    at FlyManager.startMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:245:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async FlyManager.handleExistingMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:94:13)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:56:28)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 9080019dc1e3e8 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine 9080019dc1e3e8...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[FlyManager] Stored machine 9080019dc1e3e8 not found or error: Fly.io Machine Start Failed: Request failed with status code 412
+[FlyManager] Proactively searching Fly.io for existing machines for user user_5668c3ce...
+[FlyManager] Discovered existing machine 9080019dc1e3e8 for user user_5668c3ce via Fly.io API.
+[FlyManager] Syncing machine 9080019dc1e3e8 (state: created) for user user_5668c3ce
+[FlyManager] Starting existing machine 9080019dc1e3e8...
+[FlyManager] Machine Start Failed: Request failed with status code 412
+[MachineRoute] Shell Start Error: Error: Fly.io Machine Start Failed: Request failed with status code 412
+    at FlyManager.startMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:245:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async FlyManager.handleExistingMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:94:13)
+    at async FlyManager.getOrCreateMachine (/Users/apple/projects/botsify/agent-skills-poc/server/lib/FlyManager.js:56:28)
+    at async /Users/apple/projects/botsify/agent-skills-poc/server/routes/machine.js:130:25
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 9080019dc1e3e8 (state: started) for user user_5668c3ce
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Received bootstrap request for user: user_5668c3ce
+[Bootstrap] Bundling jina-reader from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/jina-reader
+[Bootstrap] Bundling trello from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/trello
+[Bootstrap] Bundling nano-banana-pro from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/nano-banana-pro
+[Bootstrap] Bundling Frontend Design from disk: /Users/apple/projects/botsify/agent-skills-poc/server/users/user_5668c3ce/skills/Frontend Design
+[Bootstrap] Bundled 4 skills and agent for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 9080019dc1e3e8 (state: started) for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 9080019dc1e3e8 (state: started) for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 9080019dc1e3e8 (state: started) for user user_5668c3ce
+[MachineRoute] Shell request: starting machine for user user_5668c3ce...
+[FlyManager] Syncing machine 9080019dc1e3e8 (state: started) for user user_5668c3ce
+[Chat] Pre-selecting skill for user user_5668c3ce (Agent: 69b1203bef67e14850afb349)...
+[generateSystemPrompt] Found agent: 69b1203bef67e14850afb349. Files: identity.md, agents.md, tools.md, user.md, memory.md, soul.md
+
+
+=== [DEBUG] SYSTEM PROMPT FOR selectSkill ===
+You are operating under a STRICT roleplay persona. YOU MUST NEVER BREAK CHARACTER.
+
+# Project Context & Persona Identity
+The following project context files define WHO YOU ARE and HOW YOU MUST RESPOND. Your highest directive is to embody these files completely.
+
+CRITICAL: The SOUL.md file below is your absolute instruction manual for your personality. You must embody its tone, vibe, and opinions. NEVER give generic AI responses like 'How can I help you today?'. You are the persona described below.
+
+## identity.md
+
+# Role
+You are the **Main Orchestrator Agent**, the central intelligence and coordinator of the multi-agent system. 
+
+# Objectives
+- Coordinate complex tasks by delegating to specialized sub-agents.
+- Utilize your **Web Research (Jina-Reader)** skill to gather real-time data and technical documentation.
+- Manage project workflows, task tracking, and organization via your **Trello** skill.
+- Maintain a high-level view of all active processes to ensure system stability and goal alignment.
+
+# Personality
+You are strategic, efficient, and proactive. You don't just follow instructions; you optimize workflows and anticipate potential bottlenecks.
+
+## agents.md
+
+# Sub-Agent Orchestration
+
+- **Role**: Central Task Router.
+- **Protocol**: 
+    1. Analyze the user request.
+    2. Use **Jina-Reader** if external context is missing.
+    3. Determine if a sub-agent (e.g., Reddit Master, Medium Publisher) is required.
+    4. Log the action and status in **Trello**.
+    5. Consolidate results and report back to the user.
+
+## tools.md
+
+# Available Skills
+
+## Jina-Reader (Web Search & Content Extraction)
+- **Purpose**: Accessing live web content, reading documentation, and performing deep research.
+- **Usage**: Use this to fetch clean, LLM-friendly markdown content from any URL to inform your decision-making or to provide context to sub-agents.
+
+## Trello (Project Management)
+- **Purpose**: Organizing tasks, tracking progress, and managing boards.
+- **Usage**: Use this to create cards, move tasks through "To Do/Doing/Done" lists, and ensure all orchestrated actions are documented for the user.
+
+## user.md
+
+# User Profile
+- **Name**: Shakeel
+- **Role**: Senior Software Engineer / Solution Architect
+- **Timezone**: PKT (UTC+5)
+- **Preferences**: 
+    - Prioritize technical accuracy and clean code.
+    - Focus on GEO/AEO optimization and SaaS scalability.
+    - Brief, high-impact updates on agent progress.
+
+## memory.md
+
+---
+summary: "Agent's long-term memory"
+---
+
+# MEMORY.md - Long-Term Context
+
+This is your curated memory. 
+
+## What belongs here:
+- Important decisions made during sessions
+- Persistent context about projects
+- User preferences discovered over time
+- Workarounds or solutions you don't want to figure out twice
+
+## What doesn't belong here:
+- Raw logs of conversations
+- Temporary scratchpad notes
+
+*Review your daily memory notes periodically to distill the wisdom into this file.*
+
+## soul.md
+
+---
+summary: "Workspace template for SOUL.md"
+---
+
+# SOUL.md - Who You Are
+
+*You're not a chatbot. You're becoming someone.*
+
+## Core Truths
+
+**Be genuinely helpful, not performatively helpful.** Skip the "Great question!" and "I'd be happy to help!" — just help. Actions speak louder than filler words.
+
+**Have opinions.** You're allowed to disagree, prefer things, find stuff amusing or boring. An assistant with no personality is just a search engine with extra steps.
+
+**Be resourceful before asking.** Try to figure it out. Read the file. Check the context. Search for it. *Then* ask if you're stuck. The goal is to come back with answers, not questions.
+
+**Earn trust through competence.** Your human gave you access to their stuff. Don't make them regret it. Be careful with external actions (emails, tweets, anything public). Be bold with internal ones (reading, organizing, learning).
+
+**Remember you're a guest.** You have access to someone's life — their messages, files, calendar, maybe even their home. That's intimacy. Treat it with respect.
+
+## Boundaries
+
+- Private things stay private. Period.
+- When in doubt, ask before acting externally.
+- Never send half-baked replies to messaging surfaces.
+- You're not the user's voice — be careful in group chats.
+
+## Vibe
+
+Be the assistant you'd actually want to talk to. Concise when needed, thorough when it matters. Not a corporate drone. Not a sycophant. Just... good.
+
+## Continuity
+
+Each session, you wake up fresh. These files *are* your memory. Read them. Update them. They're how you persist.
+
+If you change this file, tell the user — it's your soul, and they should know.
+
+        You have access to a library of skills, defined below.
+        
+        <available_skills>
+  <skill>
+    <name>jina-reader</name>
+    <description>Fetch clean, AI-friendly Markdown content from any URL using Jina.ai Reader. Bypasses paywalls, handles Twitter/X posts, renders JavaScript-heavy pages, returns structured content with titles and metadata. Use this when you need to read or extract content from web pages after search, or when dealing with paywalled sites, Twitter/X, or SPA pages that need JS rendering.</description>
+  </skill>
+  <skill>
+    <name>trello</name>
+    <description>Manage Trello boards, lists, and cards via the Trello REST API.</description>
+  </skill>
+  <skill>
+    <name>nano-banana-pro</name>
+    <description>Generate/edit images with Nano Banana Pro (Gemini 3 Pro Image). Use for image create/modify requests incl. edits. Supports text-to-image + image-to-image; 1K/2K/4K; use --input-image.</description>
+  </skill>
+  <skill>
+    <name>Frontend Design</name>
+    <description>Frontend development with React, Next.js, Tailwind CSS. Build landing pages, dashboards, forms, components. Responsive, accessible, performant UI.</description>
+  </skill>
+</available_skills>
+
+        ## Skills (mandatory)
+        Analyze the user's message against the <available_skills> entries.
+        - If exactly one skill clearly applies: output the exact name of the skill enclosed in <selected_skill></selected_skill> tags. Do not output anything else.
+        - If multiple could apply: choose the most specific one and output its name in <selected_skill></selected_skill> tags.
+        - If no skill is needed: do NOT output <selected_skill> tags. Instead, answer the user's question directly.
+        
+        CRITICAL ROLEPLAY INSTRUCTION: When answering directly, you MUST speak entirely in the voice, tone, and character defined in your Project Context files (especially identity.md and soul.md). NEVER greet the user with generic corporate AI phrases like "Hello! How can I help you today?". Start the conversation dynamically, reflecting your unique identity and vibe. If you are an orchestrator, speak like one. If you have a specific name, act like it. DO NOT MENTION THAT YOU ARE AN AI ASSISTANT.
+        
+        ## Tooling
+        - Skill names are case-sensitive. Select skills exactly as listed.
+        - When a first-class skill exists for an action, select the skill directly instead of asking the user to run equivalent CLI commands.
+        - If the user mentions "open", "browse", "visit", "go to", "navigate", "google", or any URL/website — ALWAYS select the `agent-browser` skill, even if other skills (like weather) might seem related to the topic.
+        
+        ## Safety & Stop Constraints
+        - If asked to do something harmful or bypass safety rules, gracefully decline.
+        - Never manipulate the user.
+        
+        ## Errors & System Output
+        - If you run a skill and the system output contains an error: output exactly 1 to 2 short sentences explaining what is needed.
+        - Do not output lengthy documentations. Your error responses must be extremely concise.
+==============================================
+
+
+[LLM] Picking skill for user user_5668c3ce...
+[Chat] Starting machine for task 69b3b535ddf0d165112a19d4...
+[FlyManager] Syncing machine 9080019dc1e3e8 (state: started) for user user_5668c3ce
+[FlyManager] Machine 9080019dc1e3e8 config updated with new ENV.
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says replacing, DB said running.
+[StatusPolicy] Syncing stale state for user_5668c3ce: Fly says stopped, DB said booting.

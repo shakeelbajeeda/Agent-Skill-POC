@@ -1,0 +1,53 @@
+# fly.toml app configuration file generated for agent-sandbox-poc-1772787435 on 2026-03-06T13:57:29+05:00
+#
+# See https://fly.io/docs/reference/configuration/ for information about how to use this file.
+#
+
+app = 'agent-sandbox-poc-1772787435'
+primary_region = 'sin'
+
+[env]
+  MACHINE_IDLE_TIMEOUT_MINUTES = "2"
+  MACHINE_TASK_ACTIVE_TIMEOUT_MINUTES = "60"
+  SANDBOX_AUTH_TOKEN = "local-dev-token"
+  AGENT_SERVER_URL = "https://905c-110-39-11-10.ngrok-free.app"
+
+# Avoid "exhausted its maximum restart attempts": do not restart when a process exits (a task done or idle timeout)
+[[restart]]
+  policy = "never"
+
+[build]
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "suspend"
+  auto_start_machines = true
+  min_machines_running = 0
+
+
+[[services]]
+  min_machines_running = 0
+  internal_port = 6080
+  protocol = "tcp"
+  auto_stop_machines = "suspend"
+  auto_start_machines = false
+  [[services.ports]]
+    handlers = ["tls", "http"]
+    port = 6080
+
+[[services]]
+  min_machines_running = 0
+  internal_port = 7681
+  protocol = "tcp"
+  auto_stop_machines = "suspend"
+  auto_start_machines = false
+  [[services.ports]]
+    handlers = ["tls", "http"]
+    port = 7681
+
+[[vm]]
+  memory = '2gb'
+  cpu_kind = 'shared'
+  cpus = 2
+  memory_mb = 2048
